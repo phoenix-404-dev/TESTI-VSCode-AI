@@ -1,0 +1,26 @@
+{
+  "name": "facebook-clone",
+  "version": "1.0.0",
+  "description": "A Facebook-like social media application",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd client && npm run build",
+    "build:server": "cd server && npm run build",
+    "start": "node server/dist/index.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "social-media",
+    "facebook",
+    "clone"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
